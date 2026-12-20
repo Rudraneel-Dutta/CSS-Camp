@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+       ul{
+        list-style-type: none;
+       }
+       ul li a{
+        text-decoration: none;
+        cursor:grab;
+       }
+       a:hover{
+        color: red;
+        text-decoration: overline;
+       }
+       a:active{
+        color:green;
+        cursor:grabbing
+       }
+       input:focus{
+        background-color: yellow;
+       }
+       input:placeholder-shown{
+        font-size: 20px;
+        font-style: italic;
+        font-family: 'Courier New', Courier, monospace;
+       }
+    </style>
+</head>
+<body>
+    <h1>Pseudo Class</h1>
+    <ul>
+        <li><a href="listExample.html">Home</a></li>
+        <li><a href="text-font.html">About</a></li>
+        <li><a href="background.html">Contact</a></li>
+    </ul>
+
+    <input type="text" placeholder="Enter your name">
+</body>
+</html>
